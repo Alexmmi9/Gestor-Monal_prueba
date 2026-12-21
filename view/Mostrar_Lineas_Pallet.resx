@@ -1,0 +1,293 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="id_lineasPallet.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="numOrden_lineasPallet.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="rma_lineasPallet.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="cmmf_lineasPallet.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="referencia_lineasPallet.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="familia_lineasPallet.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="codigoIris_lineasPallet.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="manipulador_lineasPallet.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="tipo_lineasPallet.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="fisico_lineasPallet.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnBuscar_lineasPallet.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAABg2lDQ1BJQ0MgcHJvZmlsZQAAKM+VkTlI
+        A0EYhT8TJSqKhSlELLaINiqIilhKFIOgEGIEr8LdjYlCdhN2IzaWgq1g4dF4FTbW2lrYCoLgAWJnZ6Vo
+        I7L+sxEShAgODPPxZt5j5g0EDrKm5Vb3gGUXnEQsqk3PzGqhZ0I0UkcnHbrp5icmR5NUHB+3VKn1pltl
+        8b/RmFp0TajShIfMvFMQXhAeWC3kFe8Ih80lPSV8KtzlyAWF75VuFPlFccbngMoMO8nEsHBYWMuUsVHG
+        5pJjCfcLR1KWLfmB6SKnFK8ptrIr5s891QsbFu2pSaXLbCPGGBPE0TBYYZksBbpltUVxSch+tIK/1ffH
+        xWWIaxlTHCPksNB9P+oPfnfrpvt6i0kNUah58ry3dghtwdem530eet7XEQQf4cIu+XMHMPgu+mZJi+xD
+        0zqcXZY0YxvON6DlIa87ui8FZQbSaXg9kW+ageZrqJ8r9vazz/EdJKWr8SvY3YOOjGTPV3h3bXlvf57x
+        +yP6DZ9tcrnv7vErAAAACXBIWXMAAA68AAAOvAGVvHJJAAAAB3RJTUUH5QcNCSwgx5lUtQAAAX1JREFU
+        SEvllkuugjAYhQ0yMzhgA4juQRfAa0IYgDLQgYtRxjx2SyDp9TQ0KfL7wGvvNfEkXxr+Uzhp6Z908t0q
+        ioLt93t2PB7fCr5ZliXrYvrK8xyGUsjww+EwmPhuuoy+sCWXQSldRl8fHzyfz5lt23yk/Hu8FBwEAWvb
+        lslqmob5vk/OpxgdXFUVDzqdTkzTNF6bTqfsfD7zendaHzIqGCuClssl6aMOeZ5H+jKjgrGdWCnlCbBy
+        zKM8maeDcYAgsb23wLZDhmGQvuDp4MViwT94XaeALMsiPcHbV6zrOp83m81IX/B0MEAL4R9SniDLMlbX
+        NenJjAp+dKpXqxX3N5sN6cuMCgboUwgrx0FCDdsr+hhyXXfw3jWjgwH6FC0jC9u7Xq+Z4zj8ebvdku8K
+        XgoWoGVweq8PUpIkPHy32/XqMr8Kvkccxzw8iiLSVxYMwjDk4WmaDjylwQD/2jTNQV158C0+K/jfLnu4
+        U18Gpdy8W8P48wv9l2gy+QGwaJScLkbiVAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="pnlQuitarLineaPallet_lineasPallet.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAABGdBTUEAALGPC/xhBQAAAPZJREFUOE+9
+        k0kSAUEQRTtYGq+AI7gB1zCfxoGwwi2wMVyDnf+6qgJdXT1E4EW8iGxKyqzMjv5FTw6txKWoyoU8yYc8
+        W4n5bC4rMpOG3MiLHMuadNTlRF7lWnI2FSohyVY2+SBAS+7kSqZWRjtUkpXEQTIqm8VPCeh/ZMJC0ObR
+        hC+68i65h6JwlgF04icL42Uyjr5cBuQ7B78ZmNDwtUS0RpllWmP8XmvAZbM7RZnKgwk/YWMZKaPNoy1v
+        kmQeLBcby7JlJSPJXgYXEuibA1TGnrzfGTEVUAlngq+Ig39hY1m25EvLnZAs96VNwkQYL3rT+QFR9AQL
+        oTZCNynQKwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="pnlRetirarArticulo_lineasPallet.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAABGdBTUEAALGPC/xhBQAAAMVJREFUOE/V
+        008LAUEYgPGVEiWObuLAJ+HgTjk5KBcnvoF8DeXqwCdxJ1zk5uJfXMXzzppa0+y2tJd96lc7h3lrph0n
+        NuVRQFKtfiyHMQ54fVwwRQmhKmMLPcB0Qx2BZbCGbYDXA1X4NoRto80Cui6a7qfbEuaGJ84WR8gJpBRm
+        6KgV3WEOaqAVQhs79BHdoMiONoA5yM8cuh6+LjuNFWwbveQKKghMfsgNbAPEFTWEKosR9tADTpigiL+S
+        dyePNqFWMcxx3h40cql9KqegAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnConfirmarCamionSalida_palletsCamion.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAABhmlDQ1BJQ0MgcHJvZmlsZQAAKM+VkTtI
+        w1AUhv+mig+qDnYo4pChOlkQFRFcJIpFsFDaCq06mNz0BU0akhQXR8G14OBjserg4qyrg6sgCD5AHJ2c
+        FF2kxHOTQotQwQOX+/Hf+/+cey4g1EpMszrGAU23zURUEtOZVbHrFT6E0INZ9MvMMmLJxRTa1tc93aa6
+        i/As/K/61KzFAJ9IPMcM0ybeIJ7etA3O+8RBVpBV4nPiMZMaJH7kuuLxG+e8ywLPDJqpxDxxkFjMt7DS
+        wqxgasRTxGFV0ylfSHusct7irJUqrNEnf2Egq68kuU5rGFEsIYY4RCiooIgSbERo10mxkKBzqY1/yPXH
+        yaWQqwhGjgWUoUF2/eB/8Hu2Vm5ywksKSEDni+N8jABdu0C96jjfx45TPwH8z8CV3vSXa8DMJ+nVphY+
+        Aga2gYvrpqbsAZc7QOjJkE3Zlfy0hFwOeD+jb8oAg7dA75o3t8Y5Th+AFM1q+QY4OARG85S93ubd3a1z
+        +/OOOz9IP5qvcrczPhtUAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAB3RJTUUH5gEYCgAN1yL9lAAAAj9J
+        REFUSEvtlj2vKVEUhkVzxGckColEaGiQ+GxEROMjoUfQqIhCoVApuQqdikSno1Oh4acoVH6BZh1r3T0T
+        YzYzxjnFTe6TvNlr71nvu5KZiaH7zyP9fh+y2SwUi0VVwl70MPtHYIgWaWe1WvECVWm9XuOqjUQiIQtU
+        K+Z9n9lsRgGlUgm63S50Oh1Vwl70oHc+n6sbHo1GIRAIUHO5XCbz9XqFd0EPeiuVCmVhJmZjzSUcDoPR
+        aKSGXC738eB8Pk9ZmInZWHOJx+NkwDoWi1GtFfSyDARYNp/tdksGrD0eD9VaQS/LQGC32wn1a8xmM5n3
+        +z1Mp1Po9XpQr9fp9qVSKXpmKKzxDK9hD/aiB70sQz2tVouMPyGWpYzBYJCZBY1GIzgcDnA6neByufxB
+        YX08HmE4HHI9KOGFVUJmRPl8PlxfwnqeSRGe6d8a7HA4wG63C3tFJGZBagabTCbtv9E3wGazgcVieXuw
+        AH6Tb4tEtVpN0Q/NZpP9DACcz2cyvjFYHPZET4FCocDG/gXPhI+HAvcDXomLpEmv13PrB+nS6TTvXFS7
+        3Qar1SrsuUgMSsL/WbcVkV0TVK1WcdX5/X7ah0Ih2j8iGtRoPB7jiohnkUhErDOZDF13u93iGbtzMsQG
+        p9MJm80GlsslV4vF4j5A9OFmMBiA1+ul2uVy3V+Dr68vOn9EbGg0GtyGJ4g+JuJxKCqZTIrXP4Y9R4mE
+        bzpHPw5viETsWf8KsmGCfnMoMZlMIBgM0tuLL5L8mep0388qDs0WXzq4AAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnBuscarIdPallet_palletsCamion.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAABg2lDQ1BJQ0MgcHJvZmlsZQAAKM+VkTlI
+        A0EYhT8TJSqKhSlELLaINiqIilhKFIOgEGIEr8LdjYlCdhN2IzaWgq1g4dF4FTbW2lrYCoLgAWJnZ6Vo
+        I7L+sxEShAgODPPxZt5j5g0EDrKm5Vb3gGUXnEQsqk3PzGqhZ0I0UkcnHbrp5icmR5NUHB+3VKn1pltl
+        8b/RmFp0TajShIfMvFMQXhAeWC3kFe8Ih80lPSV8KtzlyAWF75VuFPlFccbngMoMO8nEsHBYWMuUsVHG
+        5pJjCfcLR1KWLfmB6SKnFK8ptrIr5s891QsbFu2pSaXLbCPGGBPE0TBYYZksBbpltUVxSch+tIK/1ffH
+        xWWIaxlTHCPksNB9P+oPfnfrpvt6i0kNUah58ry3dghtwdem530eet7XEQQf4cIu+XMHMPgu+mZJi+xD
+        0zqcXZY0YxvON6DlIa87ui8FZQbSaXg9kW+ageZrqJ8r9vazz/EdJKWr8SvY3YOOjGTPV3h3bXlvf57x
+        +yP6DZ9tcrnv7vErAAAACXBIWXMAAA68AAAOvAGVvHJJAAAAB3RJTUUH5QcNCSwgx5lUtQAAAX1JREFU
+        SEvllkuugjAYhQ0yMzhgA4juQRfAa0IYgDLQgYtRxjx2SyDp9TQ0KfL7wGvvNfEkXxr+Uzhp6Z908t0q
+        ioLt93t2PB7fCr5ZliXrYvrK8xyGUsjww+EwmPhuuoy+sCWXQSldRl8fHzyfz5lt23yk/Hu8FBwEAWvb
+        lslqmob5vk/OpxgdXFUVDzqdTkzTNF6bTqfsfD7zendaHzIqGCuClssl6aMOeZ5H+jKjgrGdWCnlCbBy
+        zKM8maeDcYAgsb23wLZDhmGQvuDp4MViwT94XaeALMsiPcHbV6zrOp83m81IX/B0MEAL4R9SniDLMlbX
+        NenJjAp+dKpXqxX3N5sN6cuMCgboUwgrx0FCDdsr+hhyXXfw3jWjgwH6FC0jC9u7Xq+Z4zj8ebvdku8K
+        XgoWoGVweq8PUpIkPHy32/XqMr8Kvkccxzw8iiLSVxYMwjDk4WmaDjylwQD/2jTNQV158C0+K/jfLnu4
+        U18Gpdy8W8P48wv9l2gy+QGwaJScLkbiVAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="pnlQuitarPallet_palletsCamion.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAABGdBTUEAALGPC/xhBQAAAPZJREFUOE+9
+        k0kSAUEQRTtYGq+AI7gB1zCfxoGwwi2wMVyDnf+6qgJdXT1E4EW8iGxKyqzMjv5FTw6txKWoyoU8yYc8
+        W4n5bC4rMpOG3MiLHMuadNTlRF7lWnI2FSohyVY2+SBAS+7kSqZWRjtUkpXEQTIqm8VPCeh/ZMJC0ObR
+        hC+68i65h6JwlgF04icL42Uyjr5cBuQ7B78ZmNDwtUS0RpllWmP8XmvAZbM7RZnKgwk/YWMZKaPNoy1v
+        kmQeLBcby7JlJSPJXgYXEuibA1TGnrzfGTEVUAlngq+Ig39hY1m25EvLnZAs96VNwkQYL3rT+QFR9AQL
+        oTZCNynQKwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="pnlAddPallet_palletsCamion.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAABGdBTUEAALGPC/xhBQAAARxJREFUOE+9
+        lEtOAkEURXuuRAzoHoSB4sDPMvxsRFmJoNG4FQfuxE+iU8fqRM8pqwxUd7UMiCc5Sb8K/ah6daH6D9bx
+        FM/xDE+wiwuzibf4iV+Zrt3gBrYyxGd8xwvcx5Woz1P8wCccYCPuxCYvuO1CgR30M4/YdyHH47iTtiaJ
+        Ebqz61DN4GA9v8fJuY/mXKLN1kIV8XYc5l6o5ik1OkDfOQ5VZIwurobqh7voWzTViQ76jvH4ZWmNDJuL
+        XnFO6WiH6DtHoYqYWAc3CdU8pUZXWBu2mFiv35z8xS7axGY1jL2JNWxtzWzyig/Yc6EJY29i/TZ/Ds7B
+        C1Cf03FssoWtGHsT6wsOc9Z0nOJOmnCIhs2/EPV2aoNdMlX1DR15TnjegP+1AAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="btnBuscarNombrePallet_palletsCamion.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAABg2lDQ1BJQ0MgcHJvZmlsZQAAKM+VkTlI
+        A0EYhT8TJSqKhSlELLaINiqIilhKFIOgEGIEr8LdjYlCdhN2IzaWgq1g4dF4FTbW2lrYCoLgAWJnZ6Vo
+        I7L+sxEShAgODPPxZt5j5g0EDrKm5Vb3gGUXnEQsqk3PzGqhZ0I0UkcnHbrp5icmR5NUHB+3VKn1pltl
+        8b/RmFp0TajShIfMvFMQXhAeWC3kFe8Ih80lPSV8KtzlyAWF75VuFPlFccbngMoMO8nEsHBYWMuUsVHG
+        5pJjCfcLR1KWLfmB6SKnFK8ptrIr5s891QsbFu2pSaXLbCPGGBPE0TBYYZksBbpltUVxSch+tIK/1ffH
+        xWWIaxlTHCPksNB9P+oPfnfrpvt6i0kNUah58ry3dghtwdem530eet7XEQQf4cIu+XMHMPgu+mZJi+xD
+        0zqcXZY0YxvON6DlIa87ui8FZQbSaXg9kW+ageZrqJ8r9vazz/EdJKWr8SvY3YOOjGTPV3h3bXlvf57x
+        +yP6DZ9tcrnv7vErAAAACXBIWXMAAA68AAAOvAGVvHJJAAAAB3RJTUUH5QcNCSwgx5lUtQAAAX1JREFU
+        SEvllkuugjAYhQ0yMzhgA4juQRfAa0IYgDLQgYtRxjx2SyDp9TQ0KfL7wGvvNfEkXxr+Uzhp6Z908t0q
+        ioLt93t2PB7fCr5ZliXrYvrK8xyGUsjww+EwmPhuuoy+sCWXQSldRl8fHzyfz5lt23yk/Hu8FBwEAWvb
+        lslqmob5vk/OpxgdXFUVDzqdTkzTNF6bTqfsfD7zendaHzIqGCuClssl6aMOeZ5H+jKjgrGdWCnlCbBy
+        zKM8maeDcYAgsb23wLZDhmGQvuDp4MViwT94XaeALMsiPcHbV6zrOp83m81IX/B0MEAL4R9SniDLMlbX
+        NenJjAp+dKpXqxX3N5sN6cuMCgboUwgrx0FCDdsr+hhyXXfw3jWjgwH6FC0jC9u7Xq+Z4zj8ebvdku8K
+        XgoWoGVweq8PUpIkPHy32/XqMr8Kvkccxzw8iiLSVxYMwjDk4WmaDjylwQD/2jTNQV158C0+K/jfLnu4
+        U18Gpdy8W8P48wv9l2gy+QGwaJScLkbiVAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <metadata name="contador_palletsCamion.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="idPallet_palletsCamion.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="nombrePallet_palletsCamion.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="nombrePalletAntiguo_palletsCamion.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="tipoPallet_palletsCamion.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="cerrado_palletsCamion.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="fechaAbierto_palletsCamion.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="fechaCerrado_palletsCamion.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+</root>
